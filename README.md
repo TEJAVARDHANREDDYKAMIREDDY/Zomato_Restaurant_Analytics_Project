@@ -131,5 +131,5 @@ The analysis highlights restaurant distribution, customer ratings, pricing patte
 
 **K Teja Vardhan Reddy**
 
-- **LinkedIn:** https://www.linkedin.com/in/teja-varedhan-reddy-kamireddy-2869a3359/
+- **LinkedIn:** https://www.linkedin.com/in/teja-vardhan-reddy-kamireddy-2869a3359/
 - **GitHub:** https://github.com/TEJAVARDHANREDDYKAMIREDDY
