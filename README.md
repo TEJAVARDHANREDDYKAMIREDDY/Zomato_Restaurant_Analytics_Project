@@ -118,6 +118,8 @@ The project includes dashboard development using four major analytical tools:
 - Interactive filters and slicers.
 
 ## Dashboard Preview
+<img width="1732" height="870" alt="Screenshot 2026-12-31 113456" src="https://github.com/user-attachments/assets/881b76d6-797d-4ed2-b2b6-d37d84c48590" />
+
 
 ## Conclusion
 
